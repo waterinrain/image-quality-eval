@@ -1,0 +1,10 @@
+# 生成物：评测集图像与元数据（可随时重建）
+data/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统文件
+Thumbs.db
+.DS_Store

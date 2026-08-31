@@ -1,0 +1,202 @@
+{
+  "n_sources": 5,
+  "levels": 5,
+  "n_items": 120,
+  "metric_rho": {
+    "gaussian_blur": {
+      "psnr": -0.636198807438205,
+      "ssim": -0.6994796834888968,
+      "lap_var": -0.7650401807929142,
+      "high_freq": -0.40594476238141297,
+      "rms_contrast": -0.2910566397575044
+    },
+    "gaussian_noise": {
+      "psnr": -0.9889847151615445,
+      "ssim": -0.8373415920279038,
+      "lap_var": 0.7948867259173271,
+      "high_freq": 0.7948867259173271,
+      "rms_contrast": 0.2345458627092608
+    },
+    "jpeg": {
+      "psnr": -0.681412408131197,
+      "ssim": -0.6794958019052173,
+      "lap_var": -0.01578674075927717,
+      "high_freq": 0.1398254181535978,
+      "rms_contrast": -0.010217052869629678
+    },
+    "contrast": {
+      "psnr": -0.9277428435288921,
+      "ssim": -0.8531618110405769,
+      "lap_var": -0.5987019169675187,
+      "high_freq": -0.5141966990164565,
+      "rms_contrast": -0.9020994719586954
+    }
+  },
+  "vision": {
+    "model": "qwen2.5vl:3b",
+    "n_scored": 24,
+    "n_failed": 0,
+    "avg_latency_s": 0.3,
+    "rho": -0.5032864332668469,
+    "rho_ssim": 0.7213871374057836,
+    "scores": [
+      {
+        "degrade": "gaussian_blur",
+        "level": 0,
+        "score": 5.0,
+        "latency_s": 0.4
+      },
+      {
+        "degrade": "gaussian_blur",
+        "level": 1,
+        "score": 5.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "gaussian_blur",
+        "level": 2,
+        "score": 4.33,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "gaussian_blur",
+        "level": 3,
+        "score": 5.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "gaussian_blur",
+        "level": 4,
+        "score": 5.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "gaussian_blur",
+        "level": 5,
+        "score": 4.33,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "gaussian_noise",
+        "level": 0,
+        "score": 5.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "gaussian_noise",
+        "level": 1,
+        "score": 3.33,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "gaussian_noise",
+        "level": 2,
+        "score": 2.67,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "gaussian_noise",
+        "level": 3,
+        "score": 2.0,
+        "latency_s": 0.4
+      },
+      {
+        "degrade": "gaussian_noise",
+        "level": 4,
+        "score": 2.33,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "gaussian_noise",
+        "level": 5,
+        "score": 2.33,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "jpeg",
+        "level": 0,
+        "score": 5.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "jpeg",
+        "level": 1,
+        "score": 5.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "jpeg",
+        "level": 2,
+        "score": 5.0,
+        "latency_s": 0.4
+      },
+      {
+        "degrade": "jpeg",
+        "level": 3,
+        "score": 4.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "jpeg",
+        "level": 4,
+        "score": 4.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "jpeg",
+        "level": 5,
+        "score": 4.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "contrast",
+        "level": 0,
+        "score": 5.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "contrast",
+        "level": 1,
+        "score": 5.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "contrast",
+        "level": 2,
+        "score": 5.0,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "contrast",
+        "level": 3,
+        "score": 5.33,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "contrast",
+        "level": 4,
+        "score": 4.67,
+        "latency_s": 0.3
+      },
+      {
+        "degrade": "contrast",
+        "level": 5,
+        "score": 4.33,
+        "latency_s": 0.3
+      }
+    ]
+  },
+  "conclusions": [
+    "指标 psnr 对退化整体呈下降趋势，平均 |ρ| = 0.81（PSNR/SSIM 为全参考指标，与退化等级高度负相关；拉普拉斯方差/高频能量/RMS 对比度为无参考指标，方向与敏感度因退化类型而异）。",
+    "指标 ssim 对退化整体呈下降趋势，平均 |ρ| = 0.77（PSNR/SSIM 为全参考指标，与退化等级高度负相关；拉普拉斯方差/高频能量/RMS 对比度为无参考指标，方向与敏感度因退化类型而异）。",
+    "指标 lap_var 对退化整体呈下降趋势，平均 |ρ| = 0.72（PSNR/SSIM 为全参考指标，与退化等级高度负相关；拉普拉斯方差/高频能量/RMS 对比度为无参考指标，方向与敏感度因退化类型而异）。",
+    "指标 high_freq 对退化整体呈上升趋势，平均 |ρ| = 0.46（PSNR/SSIM 为全参考指标，与退化等级高度负相关；拉普拉斯方差/高频能量/RMS 对比度为无参考指标，方向与敏感度因退化类型而异）。",
+    "指标 rms_contrast 对退化整体呈下降趋势，平均 |ρ| = 0.48（PSNR/SSIM 为全参考指标，与退化等级高度负相关；拉普拉斯方差/高频能量/RMS 对比度为无参考指标，方向与敏感度因退化类型而异）。",
+    "对 gaussian_blur，最敏感指标为 lap_var（ρ = -0.765）。",
+    "对 gaussian_noise，最敏感指标为 psnr（ρ = -0.989）。",
+    "对 jpeg，最敏感指标为 psnr（ρ = -0.681）。",
+    "对 contrast，最敏感指标为 psnr（ρ = -0.928）。",
+    "视觉大模型 qwen2.5vl:3b 打分与退化等级的 ρ = -0.503，与客观指标形成相互验证；模型打分/客观指标的单图差异可作失败样例回溯。",
+    "方法论结论：图像质量评估同样遵循'先验证评测管线与指标口径、再归因模型/算法'的原则——客观指标的方向（正/负相关）与敏感度（|ρ|）必须先于任何业务结论被确认。"
+  ]
+}
